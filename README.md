@@ -30,3 +30,8 @@ A lightweight Tkinter desktop GUI built on top of [yt-dlp](https://github.com/yt
 ```bash
 pip install -r requirements.txt
 python yt_video_downloader.py
+```
+
+## License
+
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
